@@ -1,0 +1,39 @@
+body {
+  background-color: #0000AA;
+  color: #FFFFFF;
+  font-size: 12px;
+}
+.nav-container {
+  border: 1px solid #FFFFFF;
+  margin: 10px 0;
+  background-color: #DE0707;
+}
+.panel-kiri {
+  border: 1px solid #FFFFFF;
+  padding: 10px;
+  min-height: 400px;
+}
+a { color: #FFFFFF; font-weight: bold; }
+a:hover { color: #FF0720; }
+footer { text-align: center; padding: 15px; }
+.carousel, .carousel-inner, .carousel-inner .item { width: 100%; }
+.carousel-inner .item img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+.carousel-caption { color: #FFFFFF; }
+@media (max-width: 767px) {
+  .carousel-inner .item img { height: 220px; }
+  .panel-kiri { min-height: auto; }
+}
+
+/* Interaksi lokal untuk latihan (navbar, dropdown, carousel) */
+.navbar-collapse { display: none; }
+.navbar-collapse.in { display: block; }
+.dropdown-menu { display: none; }
+.dropdown.open .dropdown-menu { display: block; }
+.carousel-inner .item { display: none; }
+.carousel-inner .item.active { display: block; }
+.carousel-control { cursor: pointer; }

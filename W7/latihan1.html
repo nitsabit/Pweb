@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Latihan 1 - Carousel</title>
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+  <h1>Wisata Indonesia</h1>
+  <div class="row">
+    <div class="col-sm-8 col-sm-offset-2">
+      <div id="carousel-wisata" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+          <li data-target="#carousel-wisata" data-slide-to="0" class="active"></li>
+          <li data-target="#carousel-wisata" data-slide-to="1"></li>
+          <li data-target="#carousel-wisata" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner" role="listbox">
+          <div class="item active">
+            <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=1400" alt="Gili Trawangan">
+            <div class="carousel-caption"><h3>Gili Trawangan</h3></div>
+          </div>
+          <div class="item">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1400" alt="Gunung Bromo">
+            <div class="carousel-caption"><h3>Gunung Bromo</h3></div>
+          </div>
+          <div class="item">
+            <img src="https://images.unsplash.com/photo-1596402184320-417e7178b2cd?w=1400" alt="Candi Borobudur">
+            <div class="carousel-caption"><h3>Candi Borobudur</h3></div>
+          </div>
+        </div>
+        <a class="left carousel-control" href="#carousel-wisata" role="button" data-slide="prev"><span class="glyphicon glyphicon-chevron-left"></span></a>
+        <a class="right carousel-control" href="#carousel-wisata" role="button" data-slide="next"><span class="glyphicon glyphicon-chevron-right"></span></a>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="js/bootstrap.min.js"></script>
+</body>
+</html>
