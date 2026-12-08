@@ -1,0 +1,4 @@
+document.querySelectorAll('[data-confirm]').forEach(el=>el.addEventListener('click',e=>{if(!confirm(el.dataset.confirm))e.preventDefault()}));
+document.querySelectorAll('.search').forEach(input=>input.addEventListener('input',()=>{const q=input.value.toLowerCase();const table=document.querySelector(input.dataset.target||'#data-table');if(table)table.querySelectorAll('tbody tr').forEach(row=>row.style.display=row.innerText.toLowerCase().includes(q)?'':'none')}));
+function calcTotal(){const layanan=document.querySelector('#id_layanan'),berat=document.querySelector('#berat'),out=document.querySelector('#total_preview');if(!layanan||!berat||!out)return;const price=Number(layanan.selectedOptions[0]?.dataset.price||0);out.textContent='Rp '+Math.round(price*Number(berat.value||0)).toLocaleString('id-ID')}
+document.querySelector('#id_layanan')?.addEventListener('change',calcTotal);document.querySelector('#berat')?.addEventListener('input',calcTotal);calcTotal();

@@ -1,0 +1,1 @@
+</div><footer class="footer">© <?= date('Y') ?> LaundryCrafty <span>Made for a cleaner workflow ✦</span></footer></main></div><script src="assets/app.js"></script></body></html>
