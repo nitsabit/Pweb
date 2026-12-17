@@ -1,0 +1,2 @@
+<?php require_once "includes/functions.php";$page_title='Pendaftaran Berhasil';require "includes/header.php"; ?>
+<section class="section"><div class="container"><div class="content-card" style="max-width:650px;margin:auto;text-align:center"><h1 style="font:700 36px 'Playfair Display';color:var(--navy)">Pendaftaran terkirim!</h1><p>Data pendaftaran berhasil disimpan. Silakan hubungi sekolah untuk informasi tahapan selanjutnya.</p><a class="btn btn-navy" href="index.php">Kembali ke beranda</a></div></div></section><?php require "includes/footer.php"; ?>
