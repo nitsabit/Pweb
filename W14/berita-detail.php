@@ -1,0 +1,6 @@
+<?php
+require_once "config.php";require_once "includes/functions.php";$id=filter_input(INPUT_GET,'id',FILTER_VALIDATE_INT);if(!$id)die('ID tidak valid.');
+$s=mysqli_prepare($db,"SELECT * FROM berita WHERE id=? AND status='terbit'");mysqli_stmt_bind_param($s,"i",$id);mysqli_stmt_execute($s);$n=mysqli_fetch_assoc(mysqli_stmt_get_result($s));if(!$n){http_response_code(404);die('Berita tidak ditemukan.');}
+$page_title=$n['judul'];require "includes/header.php";
+?>
+<section class="page-hero"><div class="container"><span class="eyebrow"><?= e(strtoupper($n['tipe'])) ?></span><h1><?= e($n['judul']) ?></h1><p><?= e(date('d F Y',strtotime($n['created_at']))) ?></p></div></section><section class="section"><div class="container"><article class="content-card" style="max-width:850px;margin:auto"><?php if($n['gambar']): ?><img src="uploads/berita/<?= e(rawurlencode($n['gambar'])) ?>" alt="" style="width:100%;max-height:420px;object-fit:cover"><?php endif; ?><p><strong><?= e($n['ringkasan']) ?></strong></p><div style="white-space:pre-line;line-height:1.9"><?= e($n['isi']) ?></div><p><a class="btn btn-light" href="berita.php">← Kembali</a></p></article></div></section><?php require "includes/footer.php"; ?>
